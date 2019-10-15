@@ -11,7 +11,11 @@ All needed types to create a driver extension are located in assembly
 
 Hint: Use `$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_8200)DriverFramework\CopaData.Drivers.Contracts.dll` in the Visual Studio project file to target your installation directory independent of your installation.
 
+See sample [here](../../blob/master/Samples/CopaData.Drivers.Samples.Basic/CopaData.Drivers.Samples.Basic.csproj)
+
 ## Create DriverExtension Class
+
+A driver extension class is a public .NET class, that implements interface `CopaData.Drivers.Contracts.IDriverExtension`. The next listing shows an implementation of the class in a very basic way. The interface is designed to work in a asynchronous way. 
 
 ```csharp
   using CopaData.Drivers.Contracts;
@@ -59,6 +63,13 @@ Hint: Use `$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32
     }
   }
 ```
+
+* InitializeAsync: The driver is initialized (e. g. on Runtime start)
+* ShutdownAsync: The driver is shutting down (e. g. on Runtime exit)
+* SubscribeAsync: This method is called by zenon, when a variable (by using the symbolic address) is requested (variable is adviced by showing on a screen, using in archives, etc.)
+* UnsubscribeAsync: This method is called by zenon, when a variable (by using the symbolic address) is not needed any more (e. g. a screen switch to another screen or stopping an archive)
+* WriteStringAsync: This method is called by zenon, when the string value of a variable is set.
+* WriteNumericAsync: This method is called by zenon, when the numeric/boolean value of a variable is set.
 
 # Deployment
 Driver Extensions must be located in a sub directory of `C:\Program Files (x86)\COPA-DATA\zenon 8.20\DriverExtensions` folder, for example `C:\Program Files (x86)\COPA-DATA\zenon 8.20\DriverExtensions\MyDriverExtension`.
