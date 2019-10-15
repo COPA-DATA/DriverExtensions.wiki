@@ -83,3 +83,9 @@ In project properties, add a Post-Build event, here a sample:
 
 `if not exist "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_8200)DriverExtensions\BasicSample" mkdir "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_8200)DriverExtensions\BasicSample"
 copy /y "$(TargetDir)\*.*" "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_8200)DriverExtensions\BasicSample"`
+
+## Ensure hat all dependencies are included
+By default, the build process does not copy all dependencies of .NET Standard or .NET Core libraries to the output directory. To ensure that all dependencies are copied, add the following XML tag to the driver extension project:
+
+`<CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>`
+See sample [here](../../blob/master/Samples/CopaData.Drivers.Samples.Basic/CopaData.Drivers.Samples.Basic.csproj)
