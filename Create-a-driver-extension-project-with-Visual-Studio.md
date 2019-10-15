@@ -1,4 +1,4 @@
-Driver Extensions are .NET Standard 2.0 or .NET Core 2.1 libraries (*.dll) that must be located within the zenon installation. If additional dependencies are used the must be located in the same directory. You can use a development environment of your choice, in this document we use Visual Studio 2019.
+Driver Extensions are .NET Standard 2.0 or .NET Core 2.1 libraries (*.dll) that must be located within the zenon installation. If additional dependencies are used, they must be located in the same directory. You can use a development environment of your choice, in this document we use Visual Studio 2019.
 
 # Create a new .NET Standard 2.0 or .NET Core 2.1 Library
 
