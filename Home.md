@@ -13,4 +13,4 @@ This repository contains samples for .NET based zenon driver extensions includin
 
 * [Create a driver extension project with Visual Studio](Create-a-driver-extension-project-with-Visual-Studio)
 * [Debugging driver extension](Debugging-a-driver-extension)
-* [Logging](Logging)
+* [Logging](Use-logging-in-driver-extension)
