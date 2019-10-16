@@ -9,9 +9,14 @@ This repository contains samples for .NET based zenon driver extensions includin
 * COPA-DATA zenon 8.20
 * Visual Studio 2017 or higher with recent updates
 
-# Next Steps
+# License
+The samples are publish using [MIT License](../../blob/master/LICENSE)
+
+
+# Driver Extensions from developer point of view
 
 * [Create driver extension](Create-driver-extension)
 * [Debugging driver extension](Debugging-a-driver-extension)
 * [Use logging in driver extension](Use-logging-in-driver-extension)
 * [Working with configuration](Working-with-configuration)
+
