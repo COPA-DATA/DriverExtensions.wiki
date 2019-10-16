@@ -19,4 +19,4 @@ The samples are publish using [MIT License](../../blob/master/LICENSE)
 * [Debugging driver extension](Debugging-a-driver-extension)
 * [Use logging in driver extension](Use-logging-in-driver-extension)
 * [Working with configuration](Working-with-configuration)
-
+* [Important notes for development](Important-topics-that-must-be-taken-into-account-during-the-development)
