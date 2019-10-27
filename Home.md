@@ -1,6 +1,6 @@
 # Welcome to the DriverExtensions wiki!
 
-This repository contains samples for .NET based zenon driver extensions including 
+This repository contains samples for .NET based zenon driver extensions using GENERICNET driver.
 
 # Prerequisites
 
