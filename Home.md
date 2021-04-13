@@ -5,8 +5,8 @@ This repository contains samples for .NET based zenon driver extensions using GE
 # Prerequisites
 
 * For MQTT, a message broker is needed. For the tests here, [Mosquitto MQTT broker](https://mosquitto.org/download/) is recommended to be installed locally.
-* [.NET Core 2.1](https://dotnet.microsoft.com/download/dotnet-core/2.1)
-* [COPA-DATA zenon 8.20](https://www.copadata.com/)
+* [.NET Core 3.1](https://dotnet.microsoft.com/download/dotnet-core/3.1)
+* [COPA-DATA zenon 10](https://www.copadata.com/)
 * [Visual Studio 2017 or higher](https://visualstudio.microsoft.com) with recent updates
 
 # License
