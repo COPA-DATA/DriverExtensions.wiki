@@ -11,7 +11,7 @@ All needed types to create a driver extension are located in assembly
 
 Hint: Use `$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_10000)DriverFramework\CopaData.Drivers.Contracts.dll` in the Visual Studio project file to target your installation directory independent of your installation.
 
-See sample [here](../../blob/master/Samples/CopaData.Drivers.Samples.Basic/CopaData.Drivers.Samples.Basic.csproj)
+See sample [here](../blob/master/Samples/CopaData.Drivers.Samples.Basic/CopaData.Drivers.Samples.Basic.csproj)
 
 ## Create DriverExtension Class
 
@@ -93,4 +93,4 @@ By default, the build process does not copy all dependencies of .NET Standard or
 <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
 ```
 
-See sample [here](../../blob/master/Samples/CopaData.Drivers.Samples.Basic/CopaData.Drivers.Samples.Basic.csproj)
+See sample [here](../blob/master/Samples/CopaData.Drivers.Samples.Basic/CopaData.Drivers.Samples.Basic.csproj)
