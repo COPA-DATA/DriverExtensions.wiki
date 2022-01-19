@@ -72,18 +72,18 @@ A driver extension class is a public .NET class, that implements interface `Copa
 * WriteNumericAsync: This method is called by zenon, when the numeric/boolean value of a variable is set.
 
 # Deployment
-Driver Extensions must be located in a sub directory of `C:\Program Files (x86)\COPA-DATA\zenon 10\DriverExtensions` folder, for example `C:\Program Files (x86)\COPA-DATA\zenon 10\DriverExtensions\MyDriverExtension`.
+Driver Extensions must be located in a sub directory of `C:\Program Files (x86)\COPA-DATA\zenon Software Platform 10\DriverExtensions` folder, for example `C:\Program Files (x86)\COPA-DATA\zenon Software Platform 10\DriverExtensions\MyDriverExtension`.
 
 The folder must contain the Driver Extension assembly (the project previously created) and all dependencies.
 
 ## Copy files to DriverExtensions-Folder by using a PostEvent-Step 
-Ensure that you have write access rights to folder `C:\Program Files (x86)\COPA-DATA\zenon 10\DriverExtensions` (e. g. by starting Visual Studio in Admin-Mode. 
+Ensure that you have write access rights to folder `C:\Program Files (x86)\COPA-DATA\zenon Software Platform 10\DriverExtensions` (e. g. by starting Visual Studio in Admin-Mode. 
 
 In project properties, add a Post-Build event, here a sample:
 
 ```xml 
-if not exist "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_8200)DriverExtensions\BasicSample" mkdir "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_8200)DriverExtensions\BasicSample"
-copy /y "$(TargetDir)\*.*" "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_8200)DriverExtensions\BasicSample"
+if not exist "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_10000)DriverExtensions\BasicSample" mkdir "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_10000)DriverExtensions\BasicSample"
+copy /y "$(TargetDir)\*.*" "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_10000)DriverExtensions\BasicSample"
 ```
 
 ## Ensure that all dependencies are included
