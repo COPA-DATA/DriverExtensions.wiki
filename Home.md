@@ -10,7 +10,7 @@ This repository contains samples for .NET based zenon driver extensions using GE
 * [Visual Studio 2019 or higher](https://visualstudio.microsoft.com) with recent updates
 
 # License
-The samples are published using [MIT License](../../blob/master/LICENSE)
+The samples are published using [MIT License](../blob/master/LICENSE)
 
 
 # Driver Extensions from developer point of view
