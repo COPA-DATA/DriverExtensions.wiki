@@ -7,7 +7,7 @@ With Visual Studio according project templates are available out of the box.
 ## Set references to Driver API
 
 All needed types to create a driver extension are located in assembly 
-`C:\Program Files (x86)\COPA-DATA\zenon 10\DriverFramework\CopaData.Drivers.Contracts.dll`
+`C:\Program Files (x86)\COPA-DATA\zenon Software Platform 10\DriverFramework\CopaData.Drivers.Contracts.dll`
 
 Hint: Use `$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_10000)DriverFramework\CopaData.Drivers.Contracts.dll` in the Visual Studio project file to target your installation directory independent of your installation.
 
