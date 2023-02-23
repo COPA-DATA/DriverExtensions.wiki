@@ -1,17 +1,18 @@
-Driver Extensions are .NET Standard 2.0 or .NET Core 2.1 libraries (*.dll) that must be located within the zenon installation. If additional dependencies are used, they must be located in the same directory. You can use a development environment of your choice, in this document we use Visual Studio 2019.
+Driver Extensions are .NET Standard or .NET Core libraries (*.dll) that must be located within the zenon installation. Refer to the zenon help for the matching version. If additional dependencies are used, they must be located in the same directory. You can use a development environment of your choice, in this document Visual Studio 2019 was used.
 
-# Create a new .NET Standard 2.0 or .NET Core 2.1 Library
+# Create a new .NET Standard or .NET Core Library
 
 With Visual Studio according project templates are available out of the box.
 
 ## Set references to Driver API
 
-All needed types to create a driver extension are located in assembly 
-`C:\Program Files (x86)\COPA-DATA\zenon Software Platform 10\DriverFramework\CopaData.Drivers.Contracts.dll`
+All needed types to create a driver extension are located in the assembly `CopaData.Drivers.Contracts.dll`. The following paths refer to the zenon 10 installation but must be adjusted according to your version.
+
+`C:\Program Files (x86)\COPA-DATA\zenon 10\DriverFramework\CopaData.Drivers.Contracts.dll`
 
 Hint: Use `$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_10000)DriverFramework\CopaData.Drivers.Contracts.dll` in the Visual Studio project file to target your installation directory independent of your installation.
 
-See sample [here](../blob/master/Samples/CopaData.Drivers.Samples.Basic/CopaData.Drivers.Samples.Basic.csproj)
+See sample [here](../../blob/master/Samples/CopaData.Drivers.Samples.Basic/CopaData.Drivers.Samples.Basic.csproj)
 
 ## Create DriverExtension Class
 
@@ -64,12 +65,12 @@ A driver extension class is a public .NET class, that implements interface `Copa
   }
 ```
 
-* InitializeAsync: The driver is initialized (e. g. on Runtime start)
-* ShutdownAsync: The driver is shutting down (e. g. on Runtime exit)
-* SubscribeAsync: This method is called by zenon, when a variable (by using the symbolic address) is requested (variable is adviced by showing on a screen, using in archives, etc.)
-* UnsubscribeAsync: This method is called by zenon, when a variable (by using the symbolic address) is not needed any more (e. g. a screen switch to another screen or stopping an archive)
-* WriteStringAsync: This method is called by zenon, when the string value of a variable is set.
-* WriteNumericAsync: This method is called by zenon, when the numeric/boolean value of a variable is set.
+* **InitializeAsync**: The driver is initialized (e. g. on Runtime start)
+* **ShutdownAsync**: The driver is shutting down (e. g. on Runtime exit)
+* **SubscribeAsync**: This method is called by zenon, when a variable (by using the symbolic address) is requested (variable is adviced by showing on a screen, using in archives, etc.)
+* **UnsubscribeAsync**: This method is called by zenon, when a variable (by using the symbolic address) is not needed any more (e. g. a screen switch to another screen or stopping an archive)
+* **WriteStringAsync**: This method is called by zenon, when the string value of a variable is set.
+* **WriteNumericAsync**: This method is called by zenon, when the numeric/boolean value of a variable is set.
 
 # Deployment
 Driver Extensions must be located in a sub directory of `C:\Program Files (x86)\COPA-DATA\zenon Software Platform 10\DriverExtensions` folder, for example `C:\Program Files (x86)\COPA-DATA\zenon Software Platform 10\DriverExtensions\MyDriverExtension`.
@@ -93,4 +94,4 @@ By default, the build process does not copy all dependencies of .NET Standard or
 <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
 ```
 
-See sample [here](../blob/master/Samples/CopaData.Drivers.Samples.Basic/CopaData.Drivers.Samples.Basic.csproj)
+See sample [here](../../blob/master/Samples/CopaData.Drivers.Samples.Basic/CopaData.Drivers.Samples.Basic.csproj)

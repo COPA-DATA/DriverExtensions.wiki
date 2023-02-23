@@ -2,7 +2,6 @@ To configure a driver extension, configuration files are used. These files must 
 
 ![](https://github.com/COPA-DATA/DriverExtensions/blob/master/images/DriverConfigurationFileInFiles.png)
 
-
 It is important to define the configuration file name in the corresponding GenericNet's assembly settings.
 
 ![](https://github.com/COPA-DATA/DriverExtensions/blob/master/images/AssemblySettingsWithConfigurationFile.png)
