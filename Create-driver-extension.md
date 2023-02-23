@@ -8,7 +8,7 @@ With Visual Studio according project templates are available out of the box.
 
 All needed types to create a driver extension are located in the assembly `CopaData.Drivers.Contracts.dll`. The following paths refer to the zenon 10 installation but must be adjusted according to your version.
 
-`C:\Program Files (x86)\COPA-DATA\zenon 10\DriverFramework\CopaData.Drivers.Contracts.dll`
+`C:\Program Files (x86)\COPA-DATA\zenon Software Platform 10\DriverFramework\CopaData.Drivers.Contracts.dll`
 
 Hint: Use `$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_10000)DriverFramework\CopaData.Drivers.Contracts.dll` in the Visual Studio project file to target your installation directory independent of your installation.
 
