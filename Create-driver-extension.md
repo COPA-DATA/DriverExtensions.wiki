@@ -6,7 +6,7 @@ With Visual Studio according project templates are available out of the box.
 
 ## Set references to Driver API
 
-All needed types to create a driver extension are located in the assembly `CopaData.Drivers.Contracts.dll`. The following paths refer to the zenon 10 installation but must be adjusted according to your version.
+All needed types to create a driver extension are located in the assembly `CopaData.Drivers.Contracts.dll`. The following paths refer to the zenon 12 installation but must be adjusted according to your version.
 
 `C:\Program Files (x86)\COPA-DATA\zenon Software Platform 12\Engineering\DriverFramework\CopaData.Drivers.Contracts.dll`
 
@@ -73,12 +73,12 @@ A driver extension class is a public .NET class, that implements interface `Copa
 * **WriteNumericAsync**: This method is called by zenon, when the numeric/boolean value of a variable is set.
 
 # Deployment
-Driver Extensions must be located in a sub directory of `C:\Program Files (x86)\COPA-DATA\zenon Software Platform 10\DriverExtensions` folder, for example `C:\Program Files (x86)\COPA-DATA\zenon Software Platform 10\DriverExtensions\MyDriverExtension`.
+Driver Extensions must be located in a sub directory of `C:\Program Files (x86)\COPA-DATA\zenon Software Platform 12\Engineering\DriverExtensions` folder, for example `C:\Program Files (x86)\COPA-DATA\zenon Software Platform 12\Engineering\DriverExtensions\MyDriverExtension`.
 
 The folder must contain the Driver Extension assembly (the project previously created) and all dependencies.
 
 ## Copy files to DriverExtensions-Folder by using a PostEvent-Step 
-Ensure that you have write access rights to folder `C:\Program Files (x86)\COPA-DATA\zenon Software Platform 10\DriverExtensions` (e. g. by starting Visual Studio in Admin-Mode. 
+Ensure that you have write access rights to folder `C:\Program Files (x86)\COPA-DATA\zenon Software Platform 12\Engineering\DriverExtensions` (e. g. by starting Visual Studio in Admin-Mode. 
 
 In project properties, add a Post-Build event, here a sample:
 
