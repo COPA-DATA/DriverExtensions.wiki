@@ -1,4 +1,4 @@
-Driver Extensions are .NET Standard or .NET Core libraries (*.dll) that must be located within the zenon installation. Refer to the zenon help for the matching version. If additional dependencies are used, they must be located in the same directory. You can use a development environment of your choice, in this document Visual Studio 2019 was used.
+Driver Extensions are .NET Standard or .NET Core libraries (*.dll) that must be located within the zenon installation. Refer to the zenon help for the matching version. If additional dependencies are used, they must be located in the same directory. You can use a development environment of your choice, in this document Visual Studio 2022 was used.
 
 # Create a new .NET Standard or .NET Core Library
 
@@ -8,9 +8,9 @@ With Visual Studio according project templates are available out of the box.
 
 All needed types to create a driver extension are located in the assembly `CopaData.Drivers.Contracts.dll`. The following paths refer to the zenon 10 installation but must be adjusted according to your version.
 
-`C:\Program Files (x86)\COPA-DATA\zenon Software Platform 10\DriverFramework\CopaData.Drivers.Contracts.dll`
+`C:\Program Files (x86)\COPA-DATA\zenon Software Platform 12\Engineering\DriverFramework\CopaData.Drivers.Contracts.dll`
 
-Hint: Use `$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_10000)DriverFramework\CopaData.Drivers.Contracts.dll` in the Visual Studio project file to target your installation directory independent of your installation.
+Hint: Use `$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_12000)DriverFramework\CopaData.Drivers.Contracts.dll` in the Visual Studio project file to target your installation directory independent of your installation.
 
 See sample [here](../../blob/master/Samples/CopaData.Drivers.Samples.Basic/CopaData.Drivers.Samples.Basic.csproj)
 
@@ -83,8 +83,8 @@ Ensure that you have write access rights to folder `C:\Program Files (x86)\COPA-
 In project properties, add a Post-Build event, here a sample:
 
 ```xml 
-if not exist "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_10000)DriverExtensions\BasicSample" mkdir "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_10000)DriverExtensions\BasicSample"
-copy /y "$(TargetDir)\*.*" "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_10000)DriverExtensions\BasicSample"
+if not exist "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_12000)DriverExtensions\BasicSample" mkdir "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_12000)DriverExtensions\BasicSample"
+copy /y "$(TargetDir)\*.*" "$(registry:HKEY_LOCAL_MACHINE\SOFTWARE\COPA-DATA\DataDir@ProgramDir32_12000)DriverExtensions\BasicSample"
 ```
 
 ## Ensure that all dependencies are included
