@@ -1,4 +1,4 @@
-This documentation lists some important information what to think about when creating driver extensions
+This documentation lists some important information to consider, when creating driver extensions.
 
 # No user interface
 Because zenon drivers are system services, they are not indented to have a user interface at all.
@@ -10,4 +10,4 @@ If the driver extension returns true at Method SubscribeAsync zenon supposes tha
 The timestamp defined in `IValueCallack.SetValue(..)` represents the external timestamp (date and time the value is changed on the device). The internal timestamp (zenon received the value changed) is set internally.
 
 # Status
-Set `CopaData.Drivers.Contracts.StatusBits.Spontaneous` for new variable values, set `CopaData.Drivers.Contracts.StatusBits.Invalid` when circumstances lead to invalid values (e. g. connection loses)
+Set `CopaData.Drivers.Contracts.StatusBits.Spontaneous` for new variable values, set `CopaData.Drivers.Contracts.StatusBits.Invalid` when circumstances lead to invalid values (e. g. connection losses).

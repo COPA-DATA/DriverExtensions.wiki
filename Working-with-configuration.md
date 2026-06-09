@@ -1,4 +1,4 @@
-To configure a driver extension, configuration files are used. These files must be located in the Files\Driver area of the project
+To allow a text based configuration of a driver extension, a configuration file may used. This file must be placed in the Files\Driver area of the project. 
 
 ![](https://github.com/COPA-DATA/DriverExtensions/blob/master/images/DriverConfigurationFileInFiles.png)
 

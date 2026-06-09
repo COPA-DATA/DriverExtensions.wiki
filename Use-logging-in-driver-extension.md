@@ -1,6 +1,6 @@
 For debugging and support purposes an adequate logging increases traceability and reduces the time of troubleshooting.
 
-For that reason, the InitializeAsync-Method passes an argument to a ILogger interface that allows add log entries to the zenon logging system.
+For this reason, the InitializeAsync-Method passes an argument to an ILogger interface that allows adding log entries to the zenon logging system.
 
 ```csharp
   private ILogger _logger;
@@ -18,12 +18,12 @@ For that reason, the InitializeAsync-Method passes an argument to a ILogger inte
   }
 ```
 
-By using Diagnosis Viewer, by enabling module "Driver" for GenericNet client, logging messages are shown. GenericNet driver itself create log messages if the driver extension cannot be loaded for whatever reason. Additionally, unhandled exceptions are logged as error too. The `ILogger` interface allows to create log messages with different levels. Please ensure that you use appropriate log levels:
+By using Diagnosis Viewer, by enabling module "Driver" for GenericNet client, log messages can be shown. The GenericNet driver itself will create log messages, if the driver extension cannot be loaded for whatever reason. Additionally, unhandled exceptions are logged as error too. The `ILogger` interface allows creating log messages with different levels. Please ensure that you use appropriate log levels:
 
-* **DeepDebug** - Only when I would be "tracing" the code and trying to find one part of a function specifically.
+* **DeepDebug** - Only when "tracing" the code and trying to find one part of a function specifically.
 * **Debug** - Information that is diagnostically helpful to people more than just developers (IT, sysadmins, etc.).
 * **Info** - Generally useful information to log (service start/stop, configuration assumptions, etc). This should be the out-of-the-box config level.
-* **Warn** - Anything that can potentially cause application oddities, but for which automatically recovering applicable. (Such as switching from a primary server to a secondary, retrying an operation, missing secondary data, etc.)
+* **Warn** - Anything that can potentially cause application anomalies, but for which automatic recovery is possible. (Such as retrying an operation, missing secondary data, etc.)
 * **Error** - Any error which is fatal to the operation, but not the service or application (can't open a required file, missing data, etc.). These errors will force user (administrator, or direct user) intervention. These are usually reserved  for incorrect connection strings, missing services, etc. 
 
 ```csharp
